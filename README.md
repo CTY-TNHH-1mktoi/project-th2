@@ -32,4 +32,6 @@ Hệ thống phát hiện xâm nhập mạng dựa trên luồng log và học m
 3. Ghi cách kiểm tra trong pull request. Cần ít nhất một người khác duyệt trước khi hợp nhất.
 4. Khi đầu việc được hợp nhất, cập nhật trạng thái trên bảng dự án.
 
+Theo dõi đầu việc trên [bảng Kanban](https://github.com/orgs/CTY-TNHH-1mktoi/projects/1/views/1). Bảng dành cho thành viên được cấp quyền.
+
 Xem [ADR về GitHub Flow](docs/adr/0001-github-flow.md).
