@@ -1,0 +1,30 @@
+# Cấu hình cục bộ
+.env
+.env.*
+!.env.example
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Môi trường làm việc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dữ liệu làm việc và nhật ký
+data/raw/
+data/private/
+logs/
+*.log
