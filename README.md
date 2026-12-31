@@ -12,18 +12,18 @@ Hệ thống phát hiện xâm nhập mạng dựa trên luồng log và học m
 | --- | --- |
 | Tên nhóm | |
 | Product Owner | [@trxyan](https://github.com/trxyan) |
-| Scrum Master | |
-| Tech Lead | |
-| DevOps | |
-| QA | |
+| Scrum Master | Vũ Quốc Việt |
+| Tech Lead | Trần Trọng Nghĩa |
+| DevOps | Tạ Đăng Dương |
+| QA | Trần Ngọc An |
 
-| Họ và tên | Mã sinh viên | Phần việc |
+| Họ và tên | Tài khoản GitHub | Vai trò |
 | --- | --- | --- |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| | [@trxyan](https://github.com/trxyan) | Product Owner |
+| Vũ Quốc Việt | [@vvuquoc1611](https://github.com/vvuquoc1611) | Scrum Master |
+| Trần Trọng Nghĩa | [@247480201033-code](https://github.com/247480201033-code) | Tech Lead |
+| Tạ Đăng Dương | [@tadangduong1504-art](https://github.com/tadangduong1504-art) | DevOps |
+| Trần Ngọc An | [@Anday10](https://github.com/Anday10) | QA |
 
 ## Cộng tác
 
